@@ -1,0 +1,927 @@
+
+> dev:web
+> vite dev
+
+
+  VITE v7.3.1  ready in 1465 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
+[vite] connected.
+4:49:47 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+4:49:47 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+File /home/engine/project/app/src/routes/admin.tsx was modified by another process during processing.
+4:54:06 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+4:54:06 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+5:29:51 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+5:29:51 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+5:30:49 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+5:30:49 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+5:31:04 PM [vite] (client) hmr update /src/routes/interviews.tsx, /src/routes/interviews.tsx?tsr-split=component
+5:31:04 PM [vite] (ssr) page reload src/routes/interviews.tsx
+[vite] program reload
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+File /home/engine/project/app/src/routes/admin.tsx was modified by another process during processing.
+5:40:26 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+5:40:26 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+5:40:48 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+5:40:48 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+5:41:16 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+5:41:16 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+5:43:14 PM [vite] (client) hmr update /src/routes/artistes/$id.tsx, /src/routes/artistes/$id.tsx?tsr-split=component
+5:43:14 PM [vite] (ssr) page reload src/routes/artistes/$id.tsx
+[vite] program reload
+5:43:30 PM [vite] (client) hmr update /src/routes/guests/$id.tsx, /src/routes/guests/$id.tsx?tsr-split=component
+5:43:30 PM [vite] (ssr) page reload src/routes/guests/$id.tsx
+[vite] program reload
+5:43:45 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+5:43:45 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+5:44:09 PM [vite] (client) hmr update /src/routes/chansons.tsx, /src/routes/chansons.tsx?tsr-split=component
+5:44:09 PM [vite] (ssr) page reload src/routes/chansons.tsx
+[vite] program reload
+5:44:26 PM [vite] (client) hmr update /src/routes/artistes/index.tsx, /src/routes/artistes/index.tsx?tsr-split=component
+5:44:26 PM [vite] (ssr) page reload src/routes/artistes/index.tsx
+[vite] program reload
+5:44:43 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+5:44:43 PM [vite] (ssr) page reload src/routes/emissions.tsx
+[vite] program reload
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+12:30:28 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+12:30:28 PM [vite] (ssr) page reload src/routes/emissions.tsx
+[vite] program reload
+12:30:59 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+12:30:59 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+File /home/engine/project/app/src/routes/admin.tsx was modified by another process during processing.
+12:32:26 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+12:32:26 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+1:51:08 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+1:51:08 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+1:51:11 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+1:51:11 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+File /home/engine/project/app/src/routes/admin.tsx was modified by another process during processing.
+1:51:20 PM [vite] (client) hmr update /src/routes/admin.tsx, /src/routes/admin.tsx?tsr-split=component
+1:51:20 PM [vite] (ssr) page reload src/routes/admin.tsx
+[vite] program reload
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+2:25:12 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+2:25:12 PM [vite] (ssr) page reload src/routes/emissions.tsx
+[vite] program reload
+2:25:17 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+2:25:17 PM [vite] (ssr) page reload src/routes/emissions.tsx
+2:26:17 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+2:26:17 PM [vite] (ssr) page reload src/routes/emissions.tsx
+[vite] program reload
+2:27:35 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+2:27:35 PM [vite] (ssr) page reload src/routes/emissions.tsx
+[vite] program reload
+SSR stream transform exceeded maximum lifetime (60000ms), forcing cleanup
+Error: aborted
+    at abortIncoming (node:_http_server:845:17)
+    at socketOnClose (node:_http_server:839:3)
+    at Socket.emit (node:events:520:35)
+    at TCP.<anonymous> (node:net:346:12) {
+  code: 'ECONNRESET'
+}
+2:53:01 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+2:53:01 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+[TypeError: fetch failed] {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -104,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+3:02:53 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:02:53 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:02:53 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:02:53 PM [vite] (client) page reload src/routes/__root.tsx
+3:02:56 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:02:56 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:02:56 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:02:56 PM [vite] (client) page reload src/routes/__root.tsx
+3:20:41 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:20:41 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:20:41 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:20:41 PM [vite] (client) page reload src/routes/__root.tsx
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+3:24:54 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:24:54 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:24:54 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:24:54 PM [vite] (client) page reload src/routes/__root.tsx
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+3:35:00 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:35:00 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:35:00 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:35:00 PM [vite] (client) page reload src/routes/__root.tsx
+SSR stream transform exceeded maximum lifetime (60000ms), forcing cleanup
+Error: aborted
+    at abortIncoming (node:_http_server:845:17)
+    at socketOnClose (node:_http_server:839:3)
+    at Socket.emit (node:events:520:35)
+    at TCP.<anonymous> (node:net:346:12) {
+  code: 'ECONNRESET'
+}
+3:43:53 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:43:53 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:43:53 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:43:53 PM [vite] (client) page reload src/routes/__root.tsx
+🟡 Creating /home/engine/project/app/src/routes/__root.tsx
+File /home/engine/project/app/src/routes/__root.tsx was modified by another process during processing.
+3:45:19 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:45:19 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:45:20 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:45:20 PM [vite] (client) page reload src/routes/__root.tsx
+3:45:24 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:45:24 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:45:24 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:45:24 PM [vite] (client) page reload src/routes/__root.tsx
+3:45:30 PM [vite] (client) hmr update /src/routes/__root.tsx
+3:45:30 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+3:45:30 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+3:45:30 PM [vite] (client) page reload src/routes/__root.tsx
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:00:43 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+4:00:43 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:00:53 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+4:00:53 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:00:58 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+4:00:58 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+File /home/engine/project/app/src/routes/chansons.tsx was modified by another process during processing.
+4:01:05 PM [vite] (client) hmr update /src/routes/chansons.tsx, /src/routes/chansons.tsx?tsr-split=component
+4:01:05 PM [vite] (ssr) page reload src/routes/chansons.tsx
+[vite] program reload
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+File /home/engine/project/app/src/routes/emissions.tsx was modified by another process during processing.
+4:01:20 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+4:01:20 PM [vite] (ssr) page reload src/routes/emissions.tsx
+[vite] program reload
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:01:25 PM [vite] (client) hmr update /src/routes/interviews.tsx, /src/routes/interviews.tsx?tsr-split=component
+4:01:25 PM [vite] (ssr) page reload src/routes/interviews.tsx
+[vite] program reload
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:01:45 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+4:01:45 PM [vite] (ssr) page reload src/routes/emissions.tsx
+[vite] program reload
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+🟡 Creating /home/engine/project/app/src/routes/__root.tsx
+File /home/engine/project/app/src/routes/__root.tsx was modified by another process during processing.
+4:01:50 PM [vite] (client) hmr update /src/routes/__root.tsx
+4:01:50 PM [vite] (ssr) page reload src/routes/__root.tsx
+[vite] program reload
+4:01:50 PM [vite] (client) hmr invalidate /src/routes/__root.tsx Could not Fast Refresh ("playTrack" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+4:01:50 PM [vite] (client) page reload src/routes/__root.tsx
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:02:17 PM [vite] (client) hmr update /src/routes/artistes/index.tsx, /src/routes/artistes/index.tsx?tsr-split=component
+4:02:17 PM [vite] (ssr) page reload src/routes/artistes/index.tsx
+[vite] program reload
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:03:01 PM [vite] (client) hmr update /src/routes/artistes/$id.tsx, /src/routes/artistes/$id.tsx?tsr-split=component
+4:03:01 PM [vite] (ssr) page reload src/routes/artistes/$id.tsx
+[vite] program reload
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:03:06 PM [vite] (client) hmr update /src/routes/artistes/$id.tsx, /src/routes/artistes/$id.tsx?tsr-split=component
+4:03:06 PM [vite] (ssr) page reload src/routes/artistes/$id.tsx
+[vite] program reload
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:03:10 PM [vite] (client) hmr update /src/routes/guests/$id.tsx, /src/routes/guests/$id.tsx?tsr-split=component
+4:03:10 PM [vite] (ssr) page reload src/routes/guests/$id.tsx
+[vite] program reload
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:03:17 PM [vite] (client) hmr update /src/routes/guests/$id.tsx, /src/routes/guests/$id.tsx?tsr-split=component
+4:03:17 PM [vite] (ssr) page reload src/routes/guests/$id.tsx
+[vite] program reload
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:03:27 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+4:03:27 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+4:03:27 PM [vite] (client) hmr update /src/routes/chansons.tsx, /src/routes/chansons.tsx?tsr-split=component
+4:03:27 PM [vite] (ssr) page reload src/routes/chansons.tsx
+4:03:27 PM [vite] (client) hmr update /src/routes/emissions.tsx, /src/routes/emissions.tsx?tsr-split=component
+4:03:27 PM [vite] (ssr) page reload src/routes/emissions.tsx
+4:03:27 PM [vite] (client) hmr update /src/routes/interviews.tsx, /src/routes/interviews.tsx?tsr-split=component
+4:03:27 PM [vite] (ssr) page reload src/routes/interviews.tsx
+4:03:27 PM [vite] (client) hmr update /src/routes/__root.tsx
+4:03:27 PM [vite] (ssr) page reload src/routes/__root.tsx
+4:03:27 PM [vite] (client) hmr update /src/routes/artistes/index.tsx, /src/routes/artistes/index.tsx?tsr-split=component
+4:03:27 PM [vite] (ssr) page reload src/routes/artistes/index.tsx
+4:03:27 PM [vite] (client) hmr update /src/routes/artistes/$id.tsx, /src/routes/artistes/$id.tsx?tsr-split=component
+4:03:27 PM [vite] (ssr) page reload src/routes/artistes/$id.tsx
+4:03:27 PM [vite] (client) hmr update /src/routes/guests/$id.tsx, /src/routes/guests/$id.tsx?tsr-split=component
+4:03:27 PM [vite] (ssr) page reload src/routes/guests/$id.tsx
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Upstream unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+Error: Sandbox unavailable
+    at ConvexHttpClient.getTimestampInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:256:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ConvexHttpClient.queryInner (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:297:9)
+    at async ConvexHttpClient.consistentQuery (/home/engine/project/app/node_modules/convex/src/browser/http_client.ts:233:12)
+    at async <anonymous> (/home/engine/project/app/node_modules/@convex-dev/react-query/src/index.ts:360:20)
+4:11:15 PM [vite] (client) hmr update /src/routes/index.tsx, /src/routes/index.tsx?tsr-split=component
+4:11:15 PM [vite] (ssr) page reload src/routes/index.tsx
+[vite] program reload
+Killed

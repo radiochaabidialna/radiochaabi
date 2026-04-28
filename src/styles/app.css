@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@theme {
+  --animate-spin-slow: spin 8s linear infinite;
+}
+
+@layer base {
+  html,
+  body {
+    @apply text-stone-900 bg-[#FAF9F6];
+  }
+
+  .using-mouse * {
+    outline: none !important;
+  }
+}
